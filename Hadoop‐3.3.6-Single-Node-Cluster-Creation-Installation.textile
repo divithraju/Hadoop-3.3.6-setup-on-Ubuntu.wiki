@@ -20,7 +20,7 @@ export JAVA_HOME=/home/divithraju/Downloads/jdk-8u391-linux-x64/jdk1.8.0_391
 export PATH=HOME/bin:JAVA_HOME/bin:PATH
 
  source .bashrc (Execute the bashrc file)
- echo JAVA_HOME (Check the java path)
+ echo JAVA_HOME (Check the java path
 
 =========================================================================================================================================
 
@@ -36,6 +36,7 @@ NODEMANGER ----> slaves & yarn-site.xml
 # [ And don't change any orther shell ]
 
 =========================================================================================================================================
+
 
 vi etc/hadoop/slaves
 localhost
@@ -53,11 +54,13 @@ Install the ssh key
 (Asking No Password )
 
 =========================================================================================================================================
+
 3. Format NameNode
  cd hadoop-3.3.6
  bin/hadoop namenode -format (Your Hadoop File System Ready)
 
 =========================================================================================================================================
+
 
 4. Start All Hadoop Related Services
  sbin/start-all.sh
@@ -75,6 +78,7 @@ Resource Manager - http://localhost:8088
 
 
 =========================================================================================================================================
+
 
 5.Stop All Hadoop and Yarn Related Services
  sbin/stop-all.sh
